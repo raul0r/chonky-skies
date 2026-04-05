@@ -1,0 +1,17 @@
+# CHONKY SKIES - AI Coding Rules
+
+## Stack Context
+- Frontend: Three.js (OrthographicCamera para vista 2.5D), Vite, Tailwind CSS (solo para UI Overlay).
+- Backend: Node.js con Socket.io (Authoritative Server).
+- Database: Supabase (Leaderboard only).
+
+## Coding Principles
+- AI-Generated Ratio: >90%. Prioritize Cursor Composer for all logic.
+- Performance: Assets must be procedural or embedded SVG/Canvas. NO external heavy assets.
+- Clean Code: Use functional programming where possible. Keep files under 200 lines by modularizing logic into the `/src/` subdirectories defined in the PRD.
+- Physics: Always reference `shared/constants.js` for gravity, flap force, and chill meter values. Do not hardcode numbers.
+
+## Component Guidelines
+- Render Loop: Keep the Three.js animate() loop lean. Offload logic to physics.js.
+- Multiplayer: Use client-side prediction and interpolation. The server is the source of truth for orb positions and scoring.
+- Visuals: Use "Sunset Vaporwave" palette. Vectors over pixels.
